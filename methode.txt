@@ -1,4 +1,2 @@
 https://www.youtube.com/watch?v=VO8vYOvWoAY
-
-Source code : 30usd 
 Ficher generate : decoded_traffic.txt
