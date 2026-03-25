@@ -1,0 +1,5 @@
+syntax = "proto3";
+
+message FuzzySearchClanByNameRequest {
+    string name = 1;
+}

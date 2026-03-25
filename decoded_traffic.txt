@@ -1,0 +1,48 @@
+
+================================================================================
+REQUEST
+TIME : 2026-03-25 20:21:19
+URL  : https://clientbp.ggpolarbear.com/FuzzySearchClanByName
+--------------------------------------------------------------------------------
+PROTO JSON (decoded):
+{'1': {'data': 'SBF-goats', 'wire_type': 'string'}}
+
+ENCRYPTED HEX (raw payload):
+de3d9129f71dfa8c332876b9eb4f44ad
+
+DECRYPTED HEX (for proto rebuild):
+0a095342462d676f617473
+
+================================================================================
+RESPONSE
+TIME : 2026-03-25 20:21:20
+URL  : https://clientbp.ggpolarbear.com/FuzzySearchClanByName
+--------------------------------------------------------------------------------
+PROTO JSON (decoded):
+{ '1': { 'data': { '1': {'data': 3089541431, 'wire_type': 'varint'},
+                   '12': {'data': 'only goats', 'wire_type': 'string'},
+                   '13': {'data': 'ME', 'wire_type': 'string'},
+                   '14': {'data': '{"tags": [14, 5, 4, 9, 6, 7, 8, 1, 10, 11, 12]}', 'wire_type': 'string'},
+                   '2': {'data': 'SBF-goats', 'wire_type': 'string'},
+                   '20': {'data': 400000, 'wire_type': 'varint'},
+                   '3': {'data': 1766940750, 'wire_type': 'varint'},
+                   '33': {'data': 15, 'wire_type': 'varint'},
+                   '36': {'data': 24635, 'wire_type': 'varint'},
+                   '37': {'data': 5654, 'wire_type': 'varint'},
+                   '38': {'data': 2, 'wire_type': 'varint'},
+                   '39': {'data': 202613, 'wire_type': 'varint'},
+                   '4': {'data': 11301277557, 'wire_type': 'varint'},
+                   '41': {'data': 1001, 'wire_type': 'varint'},
+                   '44': {'data': 1773832922, 'wire_type': 'varint'},
+                   '49': {'data': '', 'wire_type': 'string'},
+                   '5': {'data': 3, 'wire_type': 'varint'},
+                   '6': {'data': 30, 'wire_type': 'varint'},
+                   '7': {'data': 13, 'wire_type': 'varint'},
+                   '9': {'data': 2, 'wire_type': 'varint'}},
+         'wire_type': 'length_delimited'}}
+
+ENCRYPTED HEX (raw payload):
+0a8d0108b7d29ac10b12095342462d676f61747318cec0c5ca0620f59eef8c2a2803301e380d4802620a6f6e6c7920676f6174736a024d45722f7b2274616773223a205b31342c20352c20342c20392c20362c20372c20382c20312c2031302c2031312c2031325d7da00180b51888020fa002bbc001a802962cb00202b802f5ae0cc802e907e002da95eacd068a0300
+
+DECRYPTED HEX (for proto rebuild):
+5a8b8da4757a41a61b99c1aaed5828a6894b07ecc2198bbcc35998327400cccf040c5e8c99495df5ca306299809aed1850df3296b47efbd60279266aba41c21c95c8bfabc811b9e55b969bce0674df0ea04389357c274b4e0189649c3f44ff51af3a6f07c3a51ef21dd2c347bf39be2b1c003cfdb6fc871abfc6f718476618de9d8e2342609162443e9da91ae0892a54
